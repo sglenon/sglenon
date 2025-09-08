@@ -48,9 +48,10 @@ When I’m not in the lab or coding, you’ll probably find me:
 ---
 
 ## 📫 Let’s Connect!  
-- [LinkedIn](www.linkedin.com/in/larslenon/)  
-- [Email](simondlarslenon@gmail.com)  
-- [Instagram](instagram.com/solars_flare)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/larslenon/)  
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simondlarslenon@gmail.com)  
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/solars_flare/)  
+
 
 ---
 
