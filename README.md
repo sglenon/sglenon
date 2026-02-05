@@ -7,26 +7,24 @@ Welcome to my corner of GitHub! I’m a **chemist-turned-data enthusiast** passi
 ## 🧪 About Me  
 - 🎓 MS Graduate student in **Chemistry** at UP Diliman  
 - 🔬 Research focus: **coordination compounds and organic ligands** for antioxidant and chemosensing applications  
-- 📊 Transitioning into **Data Science & AI**, with interests in applications for chemical and biomedical research  
+- 📊 Transitioning into Artificial Intelligence 
 - ✍️ Currently working on my thesis and sharpening my skills in coding, modeling, and data analysis  
 
 ---
 
 ## ⚡ Skills & Tools  
+**Programming & Data Science:**  
+- AI Engineering (Agno, LangChain, LlamaIndex)
+- Python (pandas, numpy, matplotlib, scikit-learn)  
+- Machine learning for research applications
+
 **Chemistry & Research:**  
 - Spectroscopic & electrochemical analysis
 - Computational studies using ORCA
 - Synthesis of ligands and complexes  
 - Scientific writing & reporting  
 
-**Programming & Data Science:**  
-- Python (pandas, numpy, matplotlib, scikit-learn)  
-- Machine learning for research applications
-- AI Engineering (agno, langchain, and currently studying langgraph!)
-
 **Other Tools:**  
-- Git & GitHub for version control  
-- LaTeX & Markdown for technical writing  
 - MS Excel & Google Sheets + OriginLAB for quick analytics  
 
 ---
