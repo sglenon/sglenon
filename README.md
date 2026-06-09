@@ -5,10 +5,10 @@ Welcome to my corner of GitHub! I’m a **chemist-turned-data enthusiast** passi
 ---
 
 ## 🧪 About Me  
-- 🎓 MS Graduate student in **Chemistry** at UP Diliman  
+- 🎓 Chemist and Scientist @ UP Diliman (graduated BS Chem '23 and MS Chem '26!)
 - 🔬 Research focus: **coordination compounds and organic ligands** for antioxidant and chemosensing applications  
-- 📊 Transitioning into Artificial Intelligence 
-- ✍️ Currently working on my thesis and sharpening my skills in coding, modeling, and data analysis  
+- 📊 Very into leveraging Artificial Intelligence to solve problems and for automation 
+- ✍️ Currently working on custom Chem x AI Projects!
 
 ---
 
