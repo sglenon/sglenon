@@ -1,4 +1,4 @@
-<img width="698" height="437" alt="image" src="https://github.com/user-attachments/assets/f0a96f98-e53e-4c27-a9b7-470989b4d765" /># 👋 Hi, I'm Lars
+# 👋 Hi, I'm Lars
 
 I'm a **chemist and AI developer** building practical systems for scientific research, document intelligence, data processing, and workflow automation.
 
