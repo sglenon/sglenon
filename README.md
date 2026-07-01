@@ -1,14 +1,16 @@
-# 👋 Hi, I'm Lars
+<img width="698" height="437" alt="image" src="https://github.com/user-attachments/assets/f0a96f98-e53e-4c27-a9b7-470989b4d765" /># 👋 Hi, I'm Lars
 
 I'm a **chemist and AI developer** building practical systems for scientific research, document intelligence, data processing, and workflow automation.
 
 My work sits at the intersection of **AI engineering and chemistry**—from LLM pipelines and research agents to spectroscopy, coordination compounds, and computational chemistry.
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects 
+( ⭐ - Fav Project )
 
 | Project                                                                                         | Description                                                                                                                                                     |
 | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**Synth Assistant**](https://github.com/sglenon/synth-assistant)                               | Converts chemistry papers into structured, evidence-grounded records for synthesis parameters, characterization data, author rationale, and research summaries. |
+| ⭐ [**Synth Assistant**](https://github.com/sglenon/synth-assistant)                               | Converts chemistry papers into structured, evidence-grounded records for synthesis parameters, characterization data, author rationale, and research summaries. |
+| ⭐ [**Agentic Chemometrician**](https://github.com/sglenon/agentic-chemometrician)                 | Agent that automates the chemometric analysis process by examining the spectra and determining the most appropriate analysis method | 
 | [**Research Report Writer**](https://github.com/sglenon/Research-Report-Writer)                 | An AI-assisted workflow for organizing research evidence and producing structured reports.                                                                      |
 | [**My AI Boilerplate**](https://github.com/sglenon/My-AI-Boilerplate)                           | A reusable foundation for starting and organizing AI application projects.                                                                                      |
 | [**Excel/CSV Cleaning Experiments**](https://github.com/sglenon/Excel-CSV-Cleaning-experiments) | Processes complex multi-sheet workbooks through sheet splitting, AI-assisted table detection, data standardization, and Excel/CSV export.                       |
